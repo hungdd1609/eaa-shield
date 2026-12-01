@@ -119,7 +119,7 @@
         </h1>
         <div class="legal-meta">
           <span><strong>Effective Date:</strong> November 30, 2026</span>
-          <span><strong>Last Updated:</strong> November 30, 2026</span>
+          <span><strong>Last Updated:</strong> December 1, 2026</span>
           <span><strong>Extension Scope:</strong> Manifest V3 Chrome Extension</span>
         </div>
       </header>
@@ -207,8 +207,9 @@
           </li>
           <li>
             <strong>License Activation State (Optional):</strong> If you activate Agency Pro, your
-            local license key validation status is cached on your device so you do not have to
-            re-enter your key every session.
+            license key, activation ID, and local validation status are cached on your device
+            (<code>chrome.storage.local</code>) so you do not have to re-enter your key every
+            session and can deactivate your browser slot cleanly.
           </li>
         </ol>
         <p>None of this locally stored data is transmitted to us.</p>
@@ -226,11 +227,12 @@
         </p>
         <ul>
           <li>
-            <strong>Lemon Squeezy License API:</strong> The Extension sends an HTTPS request directly
-            to Lemon Squeezy (<code>https://api.lemonsqueezy.com/v1/licenses/activate</code> or
-            <code>/validate</code>) containing only: (1) the license key you submitted, and (2) a
-            generic non-personal browser instance label (e.g.,
-            <code>EAA Shield Chrome Extension</code>).
+            <strong>Polar.sh License API:</strong> The Extension sends an HTTPS request directly to
+            Polar.sh (<code>https://api.polar.sh/v1/customer-portal/license-keys/activate</code>,
+            <code>/validate</code>, or <code>/deactivate</code>) containing only: (1) the license
+            key you submitted (along with Polar organization/benefit identifiers and activation ID
+            when validating or deactivating), and (2) a generic non-personal browser instance label
+            (e.g., <code>Chrome Extension (&lt;random-id&gt;)</code>).
           </li>
           <li>
             <strong>What Is NOT Sent:</strong> No webpage URLs, DOM content, client names, agency
@@ -239,20 +241,20 @@
           <li>
             <strong>Merchant of Record:</strong> If you purchase a license through our
             <a
-              href="https://eaashield.lemonsqueezy.com/checkout"
+              href="https://buy.polar.sh/polar_cl_BOp6O0gzo0flBuEnNMefRddDaUIB6kV0KA2jB4X6EKm"
               target="_blank"
               rel="noopener noreferrer"
             >
               Agency Pro checkout page
             </a>
             , payment processing, invoicing, and VAT/tax compliance are handled by
-            <strong>Lemon Squeezy</strong> in accordance with the
+            <strong>Polar.sh</strong> in accordance with the
             <a
-              href="https://www.lemonsqueezy.com/privacy"
+              href="https://polar.sh/legal/privacy-policy"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Lemon Squeezy Privacy Policy
+              Polar.sh Privacy Policy
             </a>.
           </li>
         </ul>
@@ -347,7 +349,7 @@
                 <td>Health, financial, or authentication info</td>
                 <td>No</td>
                 <td>No</td>
-                <td>Not collected; checkout billing is handled directly by Lemon Squeezy.</td>
+                <td>Not collected; checkout billing is handled directly by Polar.sh.</td>
               </tr>
               <tr>
                 <td>Personal communications &amp; location</td>
@@ -410,7 +412,7 @@
             rectification, erasure, restriction, and objection regarding personal data. Because we
             do not collect or store personal data on developer servers, you retain direct control
             over all local data on your device. For billing or checkout records related to an Agency
-            Pro purchase, you may also exercise your rights directly with Lemon Squeezy or contact
+            Pro purchase, you may also exercise your rights directly with Polar.sh or contact
             us below.
           </li>
         </ul>
@@ -445,7 +447,7 @@
           <li><strong>Publisher:</strong> <span>EAA Shield</span></li>
           <li>
             <strong>Email:</strong>
-            <a class="contact-link" href="mailto:support@eaashield.dev">support@eaashield.dev</a>
+            <a class="contact-link" href="mailto:hungdd91@gmail.com">hungdd91@gmail.com</a>
           </li>
           <li>
             <strong>Support / Issues URL:</strong>
@@ -500,8 +502,8 @@
             </a>
           </li>
           <li>
-            <a class="footer-link" href="mailto:support@eaashield.dev">
-              support@eaashield.dev
+            <a class="footer-link" href="mailto:hungdd91@gmail.com">
+              hungdd91@gmail.com
             </a>
           </li>
         </ul>
