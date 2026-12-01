@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EAA Shield — WCAG 2.2 &amp; Accessibility Auditor</title>
+  <meta
+    name="description"
+    content="Audit websites against WCAG 2.2 Level AA and European Accessibility Act (Directive 2019/882) rules 100% locally in Chrome, highlight issues live, and export white-label client PDF reports."
+  >
+  <link rel="canonical" href="https://hungdd1609.github.io/eaa-shield/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EAA Shield — WCAG 2.2 &amp; Accessibility Auditor">
+  <meta
+    property="og:description"
+    content="Audit websites against WCAG 2.2 Level AA and European Accessibility Act (Directive 2019/882) rules 100% locally in Chrome, highlight issues live, and export white-label client PDF reports."
+  >
+  <meta property="og:url" content="https://hungdd1609.github.io/eaa-shield/">
+  <meta property="og:image" content="https://hungdd1609.github.io/eaa-shield/assets/icon-128.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/icon-48.png">
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/icon-128.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top">
+        <img
+          class="brand-icon"
+          src="assets/icon-48.png"
+          alt=""
+          width="36"
+          height="36"
+        >
+        <span>EAA Shield</span>
+        <span class="brand-badge">WCAG 2.2 AA</span>
+      </a>
+
+      <div class="header-controls">
+        <button
+          id="theme-toggle"
+          type="button"
+          class="btn-icon"
+          aria-label="Toggle light or dark color theme"
+          aria-pressed="false"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span id="theme-toggle-label">Theme</span>
+        </button>
+
+        <a
+          class="btn btn-primary header-cta header-cta-mobile-hide"
+          href="https://chromewebstore.google.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Add to Chrome — Free
+        </a>
+
+        <button
+          id="nav-toggle"
+          type="button"
+          class="btn-icon nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#why-eaa-shield">Features</a>
+        <a class="nav-link" href="#checks">8 WCAG 2.2 Checks</a>
+        <a class="nav-link" href="#eaa-calculator">EAA Checker</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="nav-link" href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-pill">
+            Directive (EU) 2019/882 · Mandatory Enforcement Active Since 28 June 2025
+          </p>
+          <h1 id="hero-heading" class="hero-title">
+            Ship EAA &amp; WCAG 2.2 AA Compliant Websites — Without $5,000 Audits or Fake Overlays
+          </h1>
+          <p class="hero-subtitle">
+            Run 8 automated WCAG 2.2 Level AA &amp; European Accessibility Act checks 100% locally
+            inside Chrome's side panel. Pinpoint failures live on Shopify, Webflow, Framer, or
+            <code>localhost</code>—then generate White-Label Client PDF Reports and EU Accessibility
+            Statements in one click.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://chromewebstore.google.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Add to Chrome — Free
+            </a>
+            <a class="btn btn-secondary" href="#pricing">
+              Get Agency Pro License
+            </a>
+          </div>
+
+          <ul class="hero-trust-list">
+            <li>
+              <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>100% Local In-Browser Scanning</span>
+            </li>
+            <li>
+              <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Zero Telemetry or Cloud Uploads</span>
+            </li>
+            <li>
+              <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>White-Label Client PDF &amp; CSV Exports</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- LIVE SIDE-PANEL & WHITE-LABEL PDF PREVIEW MOCKUP -->
+        <aside
+          id="preview-stage"
+          class="preview-stage"
+          data-audit-mode="after"
+          aria-label="Interactive EAA Shield Side Panel and PDF Report preview"
+        >
+          <div class="preview-toolbar">
+            <div class="preview-tabs" role="tablist" aria-label="Preview views">
+              <button
+                type="button"
+                role="tab"
+                id="tab-preview-panel"
+                class="preview-tab-btn"
+                aria-selected="true"
+                aria-controls="panel-preview-auditor"
+              >
+                Side Panel Audit
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-preview-pdf"
+                class="preview-tab-btn"
+                aria-selected="false"
+                aria-controls="panel-preview-pdf"
+                tabindex="-1"
+              >
+                White-Label PDF
+              </button>
+            </div>
+
+            <button
+              type="button"
+              id="btn-toggle-remediation"
+              class="preview-tab-btn"
+              aria-pressed="true"
+            >
+              Fixed: 96/100 (vs 64)
+            </button>
+          </div>
+
+          <div class="preview-body">
+            <!-- Mockup Panel 1: Side Panel -->
+            <div
+              id="panel-preview-auditor"
+              class="preview-panel"
+              role="tabpanel"
+              aria-labelledby="tab-preview-panel"
+            >
+              <div class="mock-panel-header">
+                <div class="mock-brand-row">
+                  <img src="assets/icon-48.png" alt="" width="28" height="28">
+                  <div>
+                    <p class="mock-title">EAA Shield Auditor</p>
+                    <p class="mock-url">checkout.nordicgear.eu</p>
+                  </div>
+                </div>
+                <span class="mock-comparison-pill">64/100 &rarr; 96/100</span>
+              </div>
+
+              <div class="mock-score-card">
+                <div class="score-ring-box" aria-hidden="true">
+                  <svg class="score-ring-svg" viewBox="0 0 92 92">
+                    <circle class="score-ring-track" cx="46" cy="46" r="36"></circle>
+                    <circle
+                      id="preview-ring-progress"
+                      class="score-ring-progress"
+                      cx="46"
+                      cy="46"
+                      r="36"
+                      stroke-dasharray="226.19"
+                      stroke-dashoffset="9.05"
+                    ></circle>
+                  </svg>
+                  <div class="score-ring-center">
+                    <span id="preview-score-num" class="score-ring-value">96</span>
+                    <span class="score-ring-max">/100</span>
+                  </div>
+                </div>
+
+                <div class="mock-score-summary">
+                  <div class="mock-status-row">
+                    <span id="preview-status-badge" class="badge badge-success">
+                      Compliant Ready
+                    </span>
+                    <span class="badge badge-accent">WCAG 2.2 AA</span>
+                  </div>
+                  <p id="preview-delta-text" class="mock-delta-text">
+                    Score improved from <strong>64/100</strong> to <strong>96/100</strong> after
+                    applying contrast &amp; target-size fixes.
+                  </p>
+                  <div class="mock-stats-row">
+                    <div class="mock-stat-chip">
+                      <span id="preview-stat-critical" class="mock-stat-num">0</span>
+                      <span class="mock-stat-lbl">Critical</span>
+                    </div>
+                    <div class="mock-stat-chip">
+                      <span id="preview-stat-serious" class="mock-stat-num">0</span>
+                      <span class="mock-stat-lbl">Serious</span>
+                    </div>
+                    <div class="mock-stat-chip">
+                      <span id="preview-stat-moderate" class="mock-stat-num">1</span>
+                      <span class="mock-stat-lbl">Moderate</span>
+                    </div>
+                    <div class="mock-stat-chip">
+                      <span id="preview-stat-rules" class="mock-stat-num">7/8</span>
+                      <span class="mock-stat-lbl">Rules OK</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-issue-stack">
+                <div id="mock-contrast-card" class="mock-issue-card is-fixed">
+                  <div class="mock-issue-top">
+                    <span class="check-code">WCAG 1.4.3 · Contrast</span>
+                    <span id="mock-contrast-badge" class="badge badge-success">
+                      Auto AA Fix Verified (7.58:1)
+                    </span>
+                  </div>
+                  <p class="mock-issue-title">
+                    Cart subtext foreground updated to nearest AA-compliant hex
+                  </p>
+                  <div class="contrast-fix-bar">
+                    <span class="swatch-chip">
+                      <span class="swatch-dot swatch-old" aria-hidden="true"></span>
+                      <code>#94a3b8</code> (2.56:1)
+                    </span>
+                    <span aria-hidden="true">&rarr;</span>
+                    <span class="swatch-chip">
+                      <span class="swatch-dot swatch-new" aria-hidden="true"></span>
+                      <code>#475569</code> (7.58:1)
+                    </span>
+                  </div>
+                </div>
+
+                <div id="mock-target-card" class="mock-issue-card is-fixed">
+                  <div class="mock-issue-top">
+                    <span class="check-code">WCAG 2.5.8 · Target Size</span>
+                    <span id="mock-target-badge" class="badge badge-success">
+                      New in WCAG 2.2 · &ge; 24&times;24px
+                    </span>
+                  </div>
+                  <p class="mock-issue-title">
+                    Quantity stepper &amp; close controls expanded from 18&times;18px to 28&times;28px
+                    (44&times;44px touch target)
+                  </p>
+                  <p class="mock-selector-note">
+                    Selector: <code>button.qty-step-inc</code> &middot; Verified locally in Chrome
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mockup Panel 2: White-Label PDF -->
+            <div
+              id="panel-preview-pdf"
+              class="preview-panel"
+              role="tabpanel"
+              aria-labelledby="tab-preview-pdf"
+              hidden
+            >
+              <div class="pdf-sheet">
+                <div class="pdf-sheet-head">
+                  <div>
+                    <p class="pdf-agency-name">Northstar Digital Studio — Accessibility Report</p>
+                    <p class="pdf-report-sub">
+                      White-Label A4 PDF Export &middot; Directive (EU) 2019/882
+                    </p>
+                  </div>
+                  <span id="pdf-score-pill" class="pdf-score-pill">96 / 100 Ready</span>
+                </div>
+
+                <div class="pdf-meta-grid">
+                  <div class="pdf-meta-box">
+                    <span class="pdf-meta-label">Client Website</span>
+                    <span class="pdf-meta-val">nordicgear.eu</span>
+                  </div>
+                  <div class="pdf-meta-box">
+                    <span class="pdf-meta-label">Standard Checked</span>
+                    <span class="pdf-meta-val">WCAG 2.2 Level AA</span>
+                  </div>
+                  <div class="pdf-meta-box">
+                    <span class="pdf-meta-label">Baseline vs Remediated</span>
+                    <span class="pdf-meta-val">64/100 &rarr; 96/100</span>
+                  </div>
+                  <div class="pdf-meta-box">
+                    <span class="pdf-meta-label">Deliverables Included</span>
+                    <span class="pdf-meta-val">PDF + EU Statement + CSV</span>
+                  </div>
+                </div>
+
+                <ul class="pdf-remediation-list">
+                  <li>
+                    <span><strong>1.4.3 Contrast:</strong> <code>#94a3b8</code> &rarr; <code>#475569</code></span>
+                    <span class="badge badge-success">7.58:1 Pass</span>
+                  </li>
+                  <li>
+                    <span><strong>2.5.8 Target Size:</strong> <code>button.qty-step-inc</code></span>
+                    <span class="badge badge-success">&ge; 24&times;24px Pass</span>
+                  </li>
+                  <li>
+                    <span><strong>EU Accessibility Statement:</strong> EN 301 549 HTML &amp; Markdown</span>
+                    <span class="badge badge-accent">Export Ready</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- WHY OVERLAY WIDGETS FAIL EAA -->
+    <section id="why-eaa-shield" class="section section-muted" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Built for Agencies &amp; EU E-Commerce</p>
+          <h2 id="why-heading" class="section-title">
+            Why Overlay Widgets Fail the European Accessibility Act
+          </h2>
+          <p class="section-lead">
+            EU Directive (EU) 2019/882 and EN 301 549 require verifiable compliance in your underlying
+            HTML and CSS—not cosmetic JavaScript toolbars bolted onto inaccessible templates.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="card-title">Code-Level Remediation, Not Overlays</h3>
+            <p class="card-text">
+              Market surveillance authorities test real keyboard focus, semantic form labels,
+              <code>&ge; 24&times;24px</code> pointer targets, and true color contrast. EAA Shield
+              pinpoints the exact DOM selector and gives your devs copy-ready hex and markup fixes.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <h3 class="card-title">100% Zero-Data-Transmission Privacy</h3>
+            <p class="card-text">
+              Every DOM scan, contrast calculation, and statement draft executes locally inside your
+              browser. Pre-launch client staging sites, checkouts, and <code>localhost</code> builds
+              never touch external crawlers or AI servers.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <h3 class="card-title">Agency White-Label Client Reporting</h3>
+            <p class="card-text">
+              Package billable accessibility retainers in minutes. Export A4 print-ready PDF audit
+              reports with your studio name and accent color, pre-filled EU Accessibility Statements,
+              and developer CSV issue tickets.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 AUTOMATED WCAG 2.2 CHECKS -->
+    <section id="checks" class="section" aria-labelledby="checks-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Deterministic DOM Inspection</p>
+          <h2 id="checks-heading" class="section-title">
+            The 8 Automated WCAG 2.2 Level AA Checks
+          </h2>
+          <p class="section-lead">
+            Every scan computes an objective 0&ndash;100 score across eight high-impact WCAG 2.2 &amp;
+            EAA criteria, complete with live on-page bounding-box highlights.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">1.4.3</span>
+              <span class="check-level">Level AA</span>
+            </div>
+            <h3 class="card-title">Contrast + Auto Hex Fix</h3>
+            <p class="card-text">
+              Computes alpha-composited luminance against effective backgrounds (<code>4.5:1</code>
+              normal, <code>3.0:1</code> large) and suggests the closest AA-passing hex color.
+            </p>
+          </article>
+
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">2.5.8</span>
+              <span class="check-tag-22">New in WCAG 2.2</span>
+            </div>
+            <h3 class="card-title">Target Size (&ge; 24&times;24px)</h3>
+            <p class="card-text">
+              Detects buttons, links, inputs, and icon triggers smaller than <code>24&times;24</code>
+              CSS pixels, with guidance for <code>44&times;44px</code> mobile touch targets.
+            </p>
+          </article>
+
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">1.1.1</span>
+              <span class="check-level">Level A</span>
+            </div>
+            <h3 class="card-title">Image &amp; SVG Alt Text</h3>
+            <p class="card-text">
+              Catches <code>&lt;img&gt;</code> tags missing <code>alt</code>, camera-filename alts
+              like <code>IMG_102.jpg</code>, and unlabelled <code>&lt;svg&gt;</code> icon controls.
+            </p>
+          </article>
+
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">1.3.1 / 3.3.2</span>
+              <span class="check-level">Level A</span>
+            </div>
+            <h3 class="card-title">Form Labels &amp; Controls</h3>
+            <p class="card-text">
+              Flags checkout, newsletter, and filter inputs relying on placeholder text instead of
+              <code>&lt;label for&gt;</code>, <code>aria-label</code>, or <code>aria-labelledby</code>.
+            </p>
+          </article>
+
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">4.1.2</span>
+              <span class="check-level">Level A</span>
+            </div>
+            <h3 class="card-title">Interactive Names</h3>
+            <p class="card-text">
+              Surfaces icon-only <code>&lt;button&gt;</code> and <code>&lt;a href&gt;</code> elements
+              lacking accessible names for screen readers and voice control.
+            </p>
+          </article>
+
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">1.3.1 / 2.4.6</span>
+              <span class="check-level">Level A / AA</span>
+            </div>
+            <h3 class="card-title">Heading Hierarchy</h3>
+            <p class="card-text">
+              Checks for missing or duplicate <code>&lt;h1&gt;</code> landmarks, empty headings, and
+              skipped levels such as jumping from <code>&lt;h1&gt;</code> to <code>&lt;h3&gt;</code>.
+            </p>
+          </article>
+
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">3.1.1</span>
+              <span class="check-level">Level A</span>
+            </div>
+            <h3 class="card-title">Page Language</h3>
+            <p class="card-text">
+              Validates a recognized BCP 47 <code>lang</code> attribute on <code>&lt;html&gt;</code>
+              so assistive tech announces EU multi-language storefronts accurately.
+            </p>
+          </article>
+
+          <article class="card check-card">
+            <div class="check-meta">
+              <span class="check-code">2.4.1 / 2.4.7</span>
+              <span class="check-level">Level A / AA</span>
+            </div>
+            <h3 class="card-title">Landmarks &amp; Focus</h3>
+            <p class="card-text">
+              Identifies missing <code>&lt;main&gt;</code> landmarks, disruptive positive
+              <code>tabindex &gt; 0</code> values, and suppressed <code>:focus</code> outlines.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE EAA MICROENTERPRISE EXEMPTION CALCULATOR -->
+    <section id="eaa-calculator" class="section section-muted" aria-labelledby="calc-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Free EU Directive 2019/882 Tool</p>
+          <h2 id="calc-heading" class="section-title">
+            EAA Microenterprise Exemption Calculator
+          </h2>
+          <p class="section-lead">
+            Under <strong>Article 4(5) of Directive (EU) 2019/882</strong>, microenterprises
+            providing digital services with fewer than 10 employees <em>and</em> annual turnover or
+            balance sheet &le; &euro;2M may qualify for exemption. Test your or your client's status
+            instantly below.
+          </p>
+        </div>
+
+        <div class="calc-layout">
+          <form id="eaa-calc-form" class="card calc-form">
+            <div class="field-group">
+              <label class="field-label" for="calc-employees">
+                Full-Time Equivalent Employees
+              </label>
+              <select id="calc-employees" class="field-control">
+                <option value="gte10">10 or more employees</option>
+                <option value="lt10">Fewer than 10 employees (&lt; 10)</option>
+              </select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label class="field-label" for="calc-turnover">Annual Turnover</label>
+                <select id="calc-turnover" class="field-control">
+                  <option value="gt2m">Over &euro;2 Million (&gt; &euro;2M)</option>
+                  <option value="lte2m">&euro;2 Million or less (&le; &euro;2M)</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-balance">Annual Balance Sheet</label>
+                <select id="calc-balance" class="field-control">
+                  <option value="gt2m">Over &euro;2 Million (&gt; &euro;2M)</option>
+                  <option value="lte2m">&euro;2 Million or less (&le; &euro;2M)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label class="field-label" for="calc-eu-market">Targets EU Consumers (B2C)?</label>
+                <select id="calc-eu-market" class="field-control">
+                  <option value="yes">Yes — sells or serves users in EU Member States</option>
+                  <option value="no">No — strictly non-EU or internal B2B only</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="calc-sector">Primary Digital Sector</label>
+                <select id="calc-sector" class="field-control">
+                  <option value="ecommerce">E-Commerce Storefront &amp; Checkout</option>
+                  <option value="saas">Consumer Web App / Digital Service</option>
+                  <option value="banking">Consumer Banking &amp; Payments</option>
+                  <option value="transport">Passenger Transport &amp; Ticketing</option>
+                  <option value="media">E-Books &amp; Audiovisual Media</option>
+                  <option value="hardware">Self-Service Terminals / Consumer Hardware</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <button type="button" id="btn-calc-micro-preset" class="btn btn-secondary">
+                Test Microenterprise (&lt; 10, &le; &euro;2M)
+              </button>
+              <button type="reset" id="btn-calc-reset" class="btn btn-secondary">
+                Reset
+              </button>
+            </div>
+          </form>
+
+          <div
+            id="eaa-calc-verdict"
+            class="verdict-panel is-mandatory"
+            role="status"
+            aria-live="polite"
+          >
+            <span id="eaa-calc-kicker" class="verdict-kicker">
+              Directive (EU) 2019/882 Assessment
+            </span>
+            <h3 id="eaa-calc-verdict-title" class="verdict-title">
+              Mandatory EAA Compliance Required (Active Enforcement)
+            </h3>
+            <p id="eaa-calc-verdict-desc" class="verdict-body">
+              Enforcement began 28 June 2025 across EU Member States. Companies with 10 or more
+              employees or exceeding both &euro;2M thresholds must meet EN 301 549 / WCAG 2.1&ndash;2.2
+              AA requirements and publish an EU Accessibility Statement.
+            </p>
+            <a
+              class="btn btn-primary"
+              href="https://chromewebstore.google.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Audit Your Site Free in Chrome
+            </a>
+            <p class="verdict-note">
+              Informational threshold check based on EU Directive 2019/882 Art. 4(5) and Recommendation
+              2003/361/EC. Does not constitute formal legal counsel.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="section" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Fair Developer &amp; Agency Pricing</p>
+          <h2 id="pricing-heading" class="section-title">
+            Start Free Forever. Upgrade Once for White-Label Client Deliverables.
+          </h2>
+          <p class="section-lead">
+            No per-domain crawl quotas or recurring SaaS bloat. Inspect unlimited pages locally for
+            free, or unlock Agency Pro for client PDF reports, EU Accessibility Statements, and CSV
+            exports.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card pricing-card">
+            <div>
+              <div class="pricing-tier-row">
+                <h3 class="card-title">Free Forever</h3>
+                <span class="badge badge-accent">For Developers &amp; QA</span>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">$0</span>
+                <span class="price-period">no account or credit card required</span>
+              </div>
+              <p class="card-text">
+                Everything you need to find, highlight, and fix WCAG 2.2 Level AA bugs locally.
+              </p>
+
+              <ul class="pricing-features">
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Unlimited in-browser WCAG 2.2 AA scans (0&ndash;100 score)</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>All 8 automated checks including 2.5.8 target size</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Live DOM scroll, locate &amp; visual highlight overlays</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Automatic AA-compliant hex color fix suggestions</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Built-in EAA Art. 4(5) exemption calculator &amp; checklist</span>
+                </li>
+              </ul>
+            </div>
+
+            <a
+              class="btn btn-secondary pricing-cta"
+              href="https://chromewebstore.google.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Add to Chrome — Free
+            </a>
+          </article>
+
+          <article class="card pricing-card is-featured">
+            <div>
+              <div class="pricing-tier-row">
+                <h3 class="card-title">Agency Pro</h3>
+                <span class="badge badge-success">White-Label Deliverables</span>
+              </div>
+              <div class="pricing-price">
+                <span class="price-amount">$49</span>
+                <span class="price-period">Lifetime license &middot; or $19 / month</span>
+              </div>
+              <p class="card-text">
+                Built for web agencies, freelancers, and EU merchants delivering audit sign-offs.
+              </p>
+
+              <ul class="pricing-features">
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Everything in Free Forever, plus:</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>White-Label PDF Client Audit Reports</strong> with custom agency name, URL, client name, preparer, and brand accent color</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>EU Accessibility Statement Generator</strong> (clean HTML &amp; Markdown pre-filled from live scan results)</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span><strong>Developer CSV / JSON Remediation Export</strong> with selectors &amp; code fixes</span>
+                </li>
+                <li>
+                  <svg class="trust-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Up to <strong>3 browser activations</strong> via Lemon Squeezy (EU VAT invoices included)</span>
+                </li>
+              </ul>
+            </div>
+
+            <a
+              class="btn btn-primary pricing-cta"
+              href="https://eaashield.lemonsqueezy.com/checkout"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Agency Pro License
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="section section-muted" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Answers Before You Install</p>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-summary">
+              <span>Does EAA Shield upload client webpage content or screenshots to external servers?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                No. All WCAG 2.2 DOM inspection, contrast mathematics, highlight overlays, and
+                report formatting run 100% locally inside your Chrome browser. Audit data stays in
+                <code>chrome.storage.local</code> on your machine, and the Free tier makes zero
+                external network requests. The only optional request occurs if you enter an Agency
+                Pro key to activate via Lemon Squeezy. See our
+                <a href="privacy.html">Privacy Policy</a> for full details.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Does it work on Shopify, Webflow, Framer, WordPress, and localhost previews?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Yes. Because EAA Shield runs directly against the live rendered DOM in your browser
+                tab, it audits password-protected Shopify themes, Webflow staging subdomains,
+                Framer sites, WordPress builds, and local <code>http://localhost</code> dev servers
+                without needing public DNS access. Restricted Chrome internal URLs such as
+                <code>chrome://</code> cannot be scripted by Chrome extension policy.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Why isn't an accessibility overlay widget enough for EAA compliance?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Directive (EU) 2019/882 and European standard EN 301 549 evaluate whether the
+                service itself meets accessibility requirements at the code and user-journey level.
+                Overlay widgets cannot reliably reconstruct missing form labels, fix heading
+                structures, or expand sub-24px checkout buttons—whereas EAA Shield highlights the
+                exact CSS selector and remediation step for your team.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Who falls under European Accessibility Act (Directive 2019/882) enforcement?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Enforcement began across EU Member States on <strong>28 June 2025</strong> and
+                covers businesses placing consumer e-commerce, digital services, banking,
+                passenger transport, or e-book media onto the EU B2C market—regardless of where the
+                company is headquartered. Service microenterprises (&lt; 10 employees and annual
+                turnover or balance sheet &le; &euro;2M) may qualify for exemption under Article 4(5).
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>How do Agency Pro licensing and multi-device activations work?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                After purchasing either the $49 Lifetime license or $19/month plan through Lemon
+                Squeezy, you receive a license key immediately by email. Paste it into the Agency Pro
+                tab inside EAA Shield to unlock up to 3 Chrome browser activations—ideal for your
+                workstation, laptop, and QA browser profile.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-link" href="#top">
+            <img class="brand-icon" src="assets/icon-48.png" alt="" width="32" height="32">
+            <span>EAA Shield</span>
+          </a>
+          <p class="footer-desc">
+            100% client-side WCAG 2.2 Level AA &amp; European Accessibility Act (Directive (EU)
+            2019/882) Chrome extension for agencies, developers, and EU merchants.
+          </p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a class="footer-link" href="#why-eaa-shield">Features</a></li>
+          <li><a class="footer-link" href="#checks">8 WCAG 2.2 Checks</a></li>
+          <li><a class="footer-link" href="#eaa-calculator">EAA Checker</a></li>
+          <li><a class="footer-link" href="#pricing">Pricing</a></li>
+          <li><a class="footer-link" href="#faq">FAQ</a></li>
+          <li><a class="footer-link" href="privacy.html">Privacy Policy</a></li>
+          <li>
+            <a
+              class="footer-link"
+              href="https://github.com/hungdd1609/eaa-shield/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Issues &amp; Support
+            </a>
+          </li>
+          <li>
+            <a class="footer-link" href="mailto:support@eaashield.dev">
+              support@eaashield.dev
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 EAA Shield. Reference standard: Directive (EU) 2019/882 (European Accessibility
+          Act) &amp; W3C WCAG 2.2 Level AA.
+        </p>
+        <p>Informational technical auditing tool; not legal representation.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
